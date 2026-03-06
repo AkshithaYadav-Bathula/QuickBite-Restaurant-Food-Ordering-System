@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class = "main">
+        <div class ="navbar">
+           <div class="nav1">
+             <div class = "logo"> College Resto</div>
+            <ul class="links">
+                <li> Home</li>
+                 <li> Menu</li>
+                  <li>About </li>
+                   <li>Location </li>
+                    <li>Contact </li>
+            </ul>
+           </div>
+            <div class="icons">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+
+        <div class="hero">
+            <div class="left">
+                <span class="l1">Are you Hungry?</span>
+                <span class="l2">Don't Wait</span>
+                <span class="l3">Lets start to order food now</span>
+                <span class="l4">Checkout menu</span>
+            </div>
+            <div class="food" id="food">
+                
+            </div>
+            
+           
+
+        </div>
+         <div class="items">
+                <div id="f1"></div>
+                <div id="f2"></div>
+                <div id="f3"></div>
+                <div id="f4"></div>
+            </div>
+    </div>
+    <script>
+        let food = document.getElementById("food");
+        let f1 = document.getElementById("f1");
+        let f2 = document.getElementById("f2");
+        let f3 = document.getElementById("f3");
+        let f4 = document.getElementById("f4");
+        f1.addEventListener('click', ()=>{
+            food.style.backgroundImage="url('/images/food1.png')";
+        });
+        f2.addEventListener('click', ()=>{
+            food.style.backgroundImage="url('/images/food2.png')";
+        });
+        f3.addEventListener('click', ()=>{
+            food.style.backgroundImage="url('/images/food3.png')";
+        });
+        f4.addEventListener('click', ()=>{
+            food.style.backgroundImage="url('/images/food4.png')";
+        });
+    </script>
+</body>
+</html>

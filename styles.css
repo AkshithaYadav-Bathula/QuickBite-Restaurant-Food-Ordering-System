@@ -1,0 +1,128 @@
+body{
+    margin:0;
+    padding:0;
+    background: url(/images/Background2.png);
+    background-size: cover;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 100px 0px 50px;
+    height: 70px;
+    align-items: center;
+}
+.links{
+    display: flex;
+    list-style: none;
+    /* justify-content: space-between; */
+    gap:40px;
+}
+.links li{
+    font-size: 19px;
+    color:orange;
+
+}
+.logo{
+    color:orange;
+    font-size: 30px;
+    font-weight: 600;
+}
+.nav1{
+    display: flex;
+    align-items: center;
+    gap:120px;
+}
+.icons{
+    display: flex;
+    gap:35px;
+    color:black;
+}
+.icons i{
+    font-size: 25px;
+
+
+}
+.hero{
+    display: flex;
+    align-items: center;
+    gap:120px;
+      /* padding-left:200px */
+      margin-top: 70px;
+
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    padding-left:240px;
+    align-items: start;
+}
+.l1{
+    font-size: 30px;
+    font-style: italic;
+    color:white;
+}
+.l2{
+font-size: 85px;
+font-weight: 600;
+color: white;
+}
+.l3{
+    font-size: 27px;
+    font-style: italic;
+    color:orange;
+    margin-bottom: 15px;
+
+
+}
+.l4{
+   color: white;
+/* font-size: 20px; */
+border: 2px solid white;
+padding: 5px 15px;
+border-radius: 30px;
+}
+.food{
+    border: 2px solid white;
+    border-radius: 50%;
+    
+}
+#food{
+    background:url(/images/food.png);
+    width: 500px;
+    height: 500px;
+    background-size: cover;
+    /* padding-right: 100px; */
+    /* margin-left: 320px; */
+
+}
+.items{
+    display: flex;
+    padding-left: 150px;
+    margin-top:-50px;
+    /* align-items: ; */
+    gap:20px;
+
+}
+#f1,#f2,#f3,#f4{
+    border: 2px solid white;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+
+#f1{
+    background: url(/images/food1.png);
+    background-size: cover;
+}
+#f2{
+    background: url(/images/food2.png);
+    background-size: cover;
+}
+#f3{
+    background: url(/images/food3.png);
+    background-size: cover;
+}
+#f4{
+    background: url(/images/food4.png);
+    background-size: cover;
+}
